@@ -32,7 +32,7 @@ src/
 | Scope | `processVahApp` |
 | Exponerad modul | `./ProcessVy` |
 | Props | `handlaggningId?: string \| null`, `aktivitetId?: string \| null` |
-| Delade singletons | `vue`, `@fkui/vue` |
+| Delade singletons | `vue` (`^3.5.40`), `@fkui/vue` (`^6.65.0`, samma exakta version som portalen, PVAHFE-NFR-03) |
 
 ## API-specifikationer
 
