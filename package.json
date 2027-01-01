@@ -12,12 +12,12 @@
     "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
-    "@fkui/date": "6.66.1",
-    "@fkui/design": "6.66.1",
-    "@fkui/logic": "6.66.1",
-    "@fkui/theme-default": "6.66.1",
+    "@fkui/date": "7.2.0",
+    "@fkui/design": "7.2.0",
+    "@fkui/logic": "7.2.0",
+    "@fkui/theme-default": "7.2.0",
     "@fkui/user-lib-design": "^1.2.0",
-    "@fkui/vue": "6.66.1",
+    "@fkui/vue": "7.2.0",
     "vue": "^3.5.40",
     "vue-router": "^4.6.3"
   },
